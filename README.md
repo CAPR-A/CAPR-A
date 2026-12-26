@@ -41,19 +41,6 @@ Powershell, Bash, SQL/SAP Crystal Reports for BI
 
 ---
 
-## Experience
-
-**IT Support Administrator/Analyst, B&M Precision Inc.** (May 2026 – Present)
-- Network and security monitoring, log review and alert triage
-- Identity and access management for a hybrid Active Directory and Entra environment, including joiner, mover and leaver changes and access reviews
-- VLAN segmentation, VPN support and technical documentation
-
-**IT Field Technician (Contract), AMG Tech Support & Geeks on Site** (March 2025 – Present)
-- On-site troubleshooting, switch and access point installation, and structured cabling in an MSP environment
-
-**Bilingual Technical Support, U-Haul International** (June 2024 – March 2026)
-- Resolved sync errors and account lockouts across 80+ calls a day using ITIL-aligned incident management
-
 ## Education
 
 - **Western Governors University:** B.S. Cybersecurity and Information Assurance (pending); M.S. projected to start Fall 2027
